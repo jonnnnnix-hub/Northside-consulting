@@ -1,0 +1,8 @@
+.next
+node_modules
+.env
+.env.local
+dist
+.pnp.*
+.yarn/install-state.gz
+.DS_Store
